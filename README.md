@@ -6,6 +6,12 @@ AGM is a **33.6M-parameter looped transformer** trained from scratch for short, 
 
 [Download code + weights](https://github.com/Adolfo-GM/agmgpt-6-r2/releases/download/v1.0.0/agmgpt-6-r2.zip) · [Weights only](https://github.com/Adolfo-GM/agmgpt-6-r2/releases/download/v1.0.0/AgmGPT-6-r2.pt) · [Training guide](TRAINING.md)
 
+## Bundled chat UI
+
+| New chat | A conversation with AGM |
+| :---: | :---: |
+| [![New chat with AGM’s purple crescent moon, message box and suggested prompts](docs/images/new-chat.jpg)](docs/images/new-chat.jpg) | [![AGM suggesting a raccoon game and answering two follow-up messages](docs/images/conversation.jpg)](docs/images/conversation.jpg) |
+
 ## Chat
 
 Extract the ZIP or clone this repo. From its root, use Python 3.11 or 3.12 in a fresh environment.
