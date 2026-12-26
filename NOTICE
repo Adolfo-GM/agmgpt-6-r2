@@ -1,0 +1,14 @@
+agmgpt-6-r2
+Copyright 2026 Adolfo-GM
+
+The project code, tokenizer, original artwork and released AGM model weights
+are licensed under the Apache License, Version 2.0.
+
+The checkpoint writer in r2/checkpoint.py is adapted from Adolfo-GM's
+earlier MIT-licensed implementation. Its notice is in licenses/checkpoint-MIT.txt.
+
+DM Sans is Copyright 2014 The DM Sans Project Authors. The font is distributed
+under the SIL Open Font License 1.1 in r2/ui/DM-Sans-LICENSE.txt.
+
+The training corpora are separate from this distribution. See TRAINING.md
+for data sources and credits.

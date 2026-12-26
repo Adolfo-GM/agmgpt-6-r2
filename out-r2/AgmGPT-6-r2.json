@@ -1,0 +1,78 @@
+{
+  "name": "AgmGPT-6-r2",
+  "assistant": "AGM",
+  "stage": "finish",
+  "time": "2026-12-26T17:04:32+00:00",
+  "training": [
+    {
+      "stage": "pretrain",
+      "tokens": 1007222784,
+      "step": 28001
+    },
+    {
+      "stage": "instruct",
+      "tokens": 92010433,
+      "step": 4233,
+      "supervised": 62391351
+    },
+    {
+      "stage": "lessons",
+      "tokens": 26003368,
+      "step": 1225,
+      "supervised": 13387809
+    },
+    {
+      "stage": "chat",
+      "tokens": 15017628,
+      "step": 695,
+      "supervised": 9500859
+    },
+    {
+      "stage": "transfer",
+      "tokens": 46017551,
+      "step": 2140,
+      "supervised": 27847621
+    },
+    {
+      "stage": "social",
+      "tokens": 36012205,
+      "step": 2237,
+      "supervised": 22804058
+    },
+    {
+      "stage": "boost",
+      "tokens": 44012618,
+      "step": 2738,
+      "supervised": 26139694
+    },
+    {
+      "stage": "bridge",
+      "tokens": 24049133,
+      "step": 1487,
+      "supervised": 14879680
+    },
+    {
+      "stage": "workshop",
+      "tokens": 42014494,
+      "step": 2601,
+      "supervised": 25285648
+    },
+    {
+      "stage": "finish",
+      "tokens": 7602707,
+      "step": 472,
+      "supervised": 4569797
+    }
+  ],
+  "parameters": 33555968,
+  "context": 1024,
+  "pretrain_tokens": 1007222784,
+  "fine_tune_tokens": 332740137,
+  "assistant_targets": 206806517,
+  "preference_pairs": 0,
+  "source": "finish.pt",
+  "source_sha256": "02f94a1afa8c11bd43a9195d6400cacbeb45776790b843017168f451352ea3fc",
+  "tokenizer_sha256": "a7ddf6f229762454961aa552ca3782aeb9f4899ec39809ab562813d26528aea2",
+  "sha256": "958d967e2941288ddecb47d38670417c344467bd8184615fcc83a0a5b6f9a8ac",
+  "bytes": 134240631
+}
