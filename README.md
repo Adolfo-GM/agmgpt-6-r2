@@ -1,4 +1,4 @@
-# ![AgmGPT-6-r2](docs/images/banner.png)
+<h1 id="agmgpt-6-r2"><img src="docs/images/banner.png" alt="AgmGPT-6-r2"></h1>
 
 <img src="r2/ui/badge.svg" alt="AGM crescent moon" align="right" width="72">
 
