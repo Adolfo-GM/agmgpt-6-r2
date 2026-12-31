@@ -4,7 +4,7 @@
 
 AGM is a **33.6M-parameter looped transformer** trained from scratch for short conversations. It gets 12 layers of depth from 8 blocks by running the middle four twice. You can chat with AGM locally on a CPU or a CUDA GPU.
 
-[**Download code and weights**](https://github.com/Adolfo-GM/agmgpt-6-r2/releases/download/v1.0.0/agmgpt-6-r2.zip) · [Weights only](https://github.com/Adolfo-GM/agmgpt-6-r2/releases/download/v1.0.0/AgmGPT-6-r2.pt) · [Training guide](TRAINING.md)
+[**Download code and weights**](https://github.com/Adolfo-GM/agmgpt-6-r2/releases/download/v1.0.0/agmgpt-6-r2.zip) · [Weights only](https://github.com/Adolfo-GM/agmgpt-6-r2/releases/download/v1.0.0/AgmGPT-6-r2.pt) · [System card](#system-card) · [Training guide](TRAINING.md)
 
 ## Chat
 
@@ -59,6 +59,14 @@ Your message, recent turns and AGM’s reply share a **1,024-token context windo
 AGM processed 1.01 billion tokens during pretraining and another 333 million across [nine stages of supervised fine-tuning](out-r2/AgmGPT-6-r2.json).
 
 The [CPU demo](TRAINING.md#try-the-pipeline-on-cpu) runs one step of pretraining and one step of fine-tuning. With [your own data](TRAINING.md#use-your-own-data), you can train from scratch or fine-tune the released weights.
+
+## System card
+
+<p align="center">
+  <a href="https://raw.githubusercontent.com/Adolfo-GM/agmgpt-6-r2/main/docs/images/system-card.png">
+    <img src="docs/images/system-card.png" width="672" alt="AgmGPT-6-r2 system card. The model has 33,555,968 parameters, a 1,024-token context window and an 8,192-token BPE vocabulary. Four of its eight blocks run twice for 12 effective layers. Training processed 1,339,962,921 tokens, including 1,007,222,784 in pretraining and 332,740,137 in fine-tuning.">
+  </a>
+</p>
 
 ## License
 
