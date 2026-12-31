@@ -1,6 +1,6 @@
-<img src="r2/ui/badge.svg" alt="AGM crescent moon" align="right" width="84">
+# ![AgmGPT-6-r2](docs/images/banner.png)
 
-# AgmGPT-6-r2
+<img src="r2/ui/badge.svg" alt="AGM crescent moon" align="right" width="72">
 
 AGM is a **33.6M-parameter looped transformer** trained from scratch for short conversations. It gets 12 layers of depth from 8 blocks by running the middle four twice. You can chat with AGM locally on a CPU or a CUDA GPU.
 
